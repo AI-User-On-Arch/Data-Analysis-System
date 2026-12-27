@@ -1,0 +1,201 @@
+ticket_id,created_date,channel,priority,team,resolve_hours,csat
+TCK-3175,2025-04-08,Phone,Low,Tier 1 Support,40.26,5.0
+TCK-3034,2025-02-15,  Web  ,Low,Tier 2 Support,26.39,1.0
+TCK-3174,2025-04-17,Email,Medium,Technical,15.5,
+TCK-3111,2025-03-10,Email,Urgent,Onboarding,1.47,5.0
+TCK-3023,2025-06-14,Chat, high ,Billing,2.6,5.0
+TCK-3054,2025-05-21,Email,Medium,Technical,12.05,2.0
+TCK-3135,2025-03-07,Chat,Medium,Technical,20.35,4.0
+TCK-3057,2025-02-22,Email,Low,Technical,20.84,1.0
+TCK-3144,2025-02-21,Phone,Urgent,Onboarding,7.29,2.0
+TCK-3095,2025-05-03,Phone,Low,Tier 2 Support,32.19,3.0
+TCK-3056,2025-05-31,Chat,Low,Tier 2 Support,20.11,1.0
+TCK-3074,2025-01-09,Chat,Low,Technical,46.07,3.0
+TCK-3131,2025-01-03,Chat,Medium,Tier 2 Support,18.06,3.0
+TCK-3042,2025-03-19,Chat,Low,Tier 1 Support,71.32,2.0
+TCK-3015,2025-05-27,Phone,Medium,Onboarding ,16.27,
+TCK-3064,2025-02-16,Chat,High,Onboarding,6.59,
+TCK-3017,2025-06-07,Web,Low,Tier 2 Support,42.1,2.0
+TCK-3061,2025-05-29,Chat, low ,Tier 1 Support,25.03,1.0
+TCK-3112,2025-02-24,Web,Urgent,Onboarding,3.64,5.0
+TCK-3001,2025-05-12,Chat,Medium,Technical,21.06,3.0
+TCK-3003,2025-04-22,Web,High,Technical,2.29,
+TCK-3047,2025-06-18,Web,Low,Tier 2 Support,84.95,4.0
+TCK-3087,2025-03-23,Chat,Urgent,Tier 1 Support,6.47,4.0
+TCK-3089,2025-03-13,Email,High,Tier 2 Support,14.84,1.0
+TCK-3062,2025-05-31,Chat,Medium,Technical,16.52,1.0
+TCK-3163,2025-05-31,Chat,Medium,Tier 2 Support,13.67,5.0
+TCK-3078,2025-05-09,  Phone  ,Medium,Technical,35.66,5.0
+TCK-3127,2025-04-23,Web,Medium,Billing,28.64,5.0
+TCK-3205,2025-05-02,,Low,  Tier 2 Support  ,24.0,2.0
+TCK-3004,2025-06-07,Chat,High,Onboarding,18.37,2.0
+TCK-3136,2025-05-11,Phone,Medium,Technical,18.66,
+TCK-3030,2025-04-23,Web,Medium,Tier 2 Support,12.2,5.0
+TCK-3026,2025-02-22,Email,Medium,Billing,15.93,4.0
+TCK-3027,2025-03-08,Email,Low,Tier 2 Support,22.85,3.0
+TCK-3094,2025-03-12,Phone,Medium,Tier 2 Support,6.84,1.0
+TCK-3037,2025-01-16,Email,High,Tier 1 Support,6.81,3.0
+TCK-3084,2025-03-04,Chat,Low,Billing,41.21,4.0
+TCK-3152,2025-05-26,Email,Low,Technical,26.58,
+TCK-3140,2025-04-28,Email,High,Billing,12.28,3.0
+TCK-3121,2025-02-21,Email,Low,Tier 2 Support,59.48,3.0
+TCK-3164,2025-05-29,Email,High,Tier 1 Support,4.45,2.0
+TCK-3138,2025-05-10,Email,Low,Tier 1 Support,51.21,3.0
+TCK-3031,2025-04-27,Chat,Urgent,Billing,1.21,4.0
+TCK-3104,2025-02-17,Phone,Medium,Technical,15.04,1.0
+TCK-3099,2025-03-08,Chat,Low,Tier 1 Support,59.46,1.0
+TCK-3012,2025-05-01,Phone,High,Tier 2 Support,3.68,2.0
+TCK-3055,2025-05-06,Web,Medium,Onboarding,28.56,2.0
+TCK-3098,2025-01-18,Chat,Medium,Tier 1 Support,35.1,1.0
+TCK-3102,2025-01-08,Web, medium ,Tier 1 Support,8.71,1.0
+TCK-3053,2025-03-14,Chat,Medium,Onboarding,16.86,4.0
+TCK-3043,2025-03-12,Chat,Low,Technical,49.5,
+TCK-3155,2025-05-06,Chat,Medium,Tier 1 Support,6.5,3.0
+TCK-3124,2025-03-18,Chat,Medium,Onboarding,12.2,4.0
+TCK-3201,2025-13-40,Email,High,Technical,12.5,4.0
+TCK-3151,2025-03-11,Phone,Low,Tier 1 Support,38.46,5.0
+TCK-3117,2025-06-19,Chat,High,Tier 1 Support,2.99,1.0
+TCK-3113,2025-06-18,Phone,Medium,Tier 1 Support,18.25,4.0
+TCK-3157,2025-02-02,Email,High,Tier 2 Support,3.89,
+TCK-3010,2025-06-30,Chat,Urgent,Tier 1 Support,2.46,2.0
+TCK-3088,2025-05-18,Email,Medium,Billing,14.54,2.0
+TCK-3166,2025-06-23,Email,High,Billing,17.18,5.0
+TCK-3149,2025-06-06,Chat,Medium,Tier 1 Support,22.37,1.0
+TCK-3096,2025-02-08,Email,High,Tier 1 Support,14.84,
+TCK-3113,2025-06-18,Phone,Medium,Tier 1 Support,18.25,4.0
+TCK-3033,2025-06-04,Chat,Low,Tier 1 Support,52.95,5.0
+TCK-3016,2025-03-13,Email,Medium,Tier 1 Support,12.53,3.0
+TCK-3123,2025-03-31,Email,Urgent,Tier 2 Support,1.39,3.0
+TCK-3185,2025-01-28,Email,Low,Tier 1 Support,23.44,1.0
+TCK-3070,2025-03-01,Email,Low,Tier 2 Support,47.67,5.0
+TCK-3129,2025-06-18,Email,Medium,Technical,23.07,5.0
+TCK-3067,2025-03-28,Web,High,Tier 1 Support,10.6,5.0
+TCK-3128,2025-03-10,Web,Medium,Technical,5.6,4.0
+TCK-3052,2025-04-07,Chat,Low,Tier 1 Support,40.23,3.0
+TCK-3159,2025-01-18,Web,Low,Tier 1 Support,29.03,3.0
+TCK-3182,2025-03-19,Email,High,Billing,11.14,
+TCK-3114,2025-06-05,Chat,Low,Technical,6.56,5.0
+TCK-3173,2025-02-05,Email,Medium,Billing,25.09,1.0
+TCK-3165,2025-02-26,Chat,Urgent,Billing,3.65,4.0
+TCK-3119,2025-01-21,Email,Urgent,Onboarding,,5.0
+TCK-3103,2025-05-04,Email,Medium,Tier 1 Support,14.31,4.0
+TCK-3013,2025-06-17,Email,Medium,Tier 1 Support,,5.0
+TCK-3180,2025-05-01,Email,High,Tier 1 Support,13.95,
+TCK-3204,2025-03-14,Web,URGENT,Onboarding,pending,
+TCK-3050,2025-04-21,Email,Low,Billing,62.09,2.0
+TCK-3065,2025-01-08,Email,Medium,Billing,7.12,
+TCK-3011,2025-03-02,Chat,Medium,Billing,22.14,3.0
+TCK-3109,2025-04-27,Chat,High,Technical,6.83,5.0
+TCK-3169,2025-06-18,Chat,High,Tier 2 Support,17.02,1.0
+TCK-3186,2025-04-22,Chat,High,Billing,5.9,1.0
+TCK-3006,2025-06-03,  Email  ,Medium,Tier 2 Support,16.98,3.0
+TCK-3122,2025-01-21,Phone,Low,Technical,20.95,3.0
+TCK-3116,2025-01-31,Chat,High,Onboarding,3.57,1.0
+TCK-3150,2025-03-30,Chat,Medium,Technical,19.92,4.0
+TCK-3059,2025-04-14,Web,Medium,Technical,31.21,5.0
+TCK-3007,2025-06-12,Email,Medium,Tier 2 Support,9.15,1.0
+TCK-3105,2025-01-18,Chat,High,Technical,10.54,3.0
+TCK-3100,2025-05-17,Phone,High,Tier 1 Support ,5.71,3.0
+TCK-3172,2025-03-16,Email,Low,Technical,17.39,
+TCK-3022,2025-02-11,Chat,High,Tier 2 Support,8.15,3.0
+TCK-3036,2025-02-13,Email,Medium,Tier 2 Support,19.36,3.0
+TCK-3120,2025-05-11,Email,Medium,Tier 2 Support,20.47,2.0
+TCK-3178,2025-01-11,Phone,Low,Tier 2 Support,10.97,
+TCK-3147,2025-01-10,Chat,Low,Tier 2 Support,80.0,4.0
+TCK-3063,2025-01-10,Phone,Low,Tier 1 Support,53.73,5.0
+TCK-3176,2025-06-12,Web,Medium,Tier 2 Support,22.63,3.0
+TCK-3142,2025-01-18,Phone,Urgent,Onboarding,2.75,5.0
+TCK-3107,2025-02-10,Email,Low,Tier 2 Support,34.69,3.0
+TCK-3021,,Email,Low,Technical,37.1,3.0
+TCK-3086,2025-05-10,Chat,Medium,Onboarding,10.41,1.0
+TCK-3158,2025-02-27,Chat,Urgent,Tier 2 Support,4.18,3.0
+TCK-3066,2025-03-24,Email,Low,Technical,25.62,
+TCK-3058,2025-03-17,Web,Low,Technical,,1.0
+TCK-3118,2025-01-16,Email,Low,Billing,24.08,1.0
+TCK-3029,2025-04-02,Email,Medium,Tier 1 Support,12.52,1.0
+TCK-3005,2025-02-25,Chat,Medium,Billing,15.58,3.0
+TCK-3101,2025-01-15,Web,Urgent,Billing,1.7,3.0
+TCK-3117,2025-06-19,Chat,High,Tier 1 Support,2.99,1.0
+TCK-3032,2025-04-04,Chat,Urgent,Technical,11.24,4.0
+TCK-3181,2025-06-21,Chat,Low,Tier 1 Support,96.6,4.0
+TCK-3040,2025-02-16,Chat,Medium,Billing,17.1,4.0
+TCK-3039,2025-05-08,Email,Low,Technical,21.14,5.0
+TCK-3206,2025-06-31,Phone,High,Billing,,
+TCK-3112,2025-02-24,Web,Urgent,Onboarding,3.64,5.0
+TCK-3060,2025-02-01,Chat,High,Tier 1 Support,3.17,4.0
+TCK-3114,2025-06-05,Chat,Low,Technical,6.56,5.0
+TCK-3051,2025-06-18,Email,Urgent,Tier 1 Support,0.46,5.0
+TCK-3085,2025-03-24,Email,High,Tier 1 Support,2.69,3.0
+TCK-3167,2025-03-25,Chat,High,Tier 2 Support,10.89,5.0
+TCK-3145,2025-02-05,Chat,Medium,Tier 2 Support,35.47,5.0
+TCK-3148,2025-01-23,Phone,Low,Technical,38.1,2.0
+TCK-3076,2025-06-25,Phone,Medium,Billing,5.58,5.0
+TCK-3125,2025-06-19,Phone,Medium,Tier 1 Support,27.28,4.0
+TCK-3106,2025-02-13,Chat,Low,Technical,8.03,5.0
+TCK-3179,2025-01-23,Email,Low,Billing,31.9,2.0
+TCK-3009,2025-03-13,Email, low ,Onboarding,89.29,3.0
+TCK-3041,2025-01-02,Phone,Low,Tier 2 Support,25.96,1.0
+TCK-3111,2025-03-10,Email,Urgent,Onboarding,1.47,5.0
+TCK-3048,2025-02-16,Chat,Medium,Tier 1 Support,8.61,3.0
+TCK-3049,2025-01-14,Phone,Medium,Technical ,25.78,
+TCK-3019,2025-06-12,Phone,Urgent,Tier 2 Support,3.97,4.0
+TCK-3044,2025-02-27,Phone,Medium,Onboarding,17.27,4.0
+TCK-3018,2025-03-21,Web,Medium,Technical,16.54,
+TCK-3091,2025-04-08,Chat,Low,Billing,38.62,2.0
+TCK-3118,2025-01-16,Email,Low,Billing,24.08,1.0
+TCK-3020,2025-01-07,Phone,High,Billing,5.26,3.0
+TCK-3079,2025-03-31,Email,High,Technical,6.23,4.0
+TCK-3170,2025-03-09,Chat,Low,Tier 1 Support,63.32,3.0
+TCK-3073,2025-03-13,Chat,High,Onboarding,6.28,3.0
+TCK-3069,2025-01-27,Email,High,Tier 2 Support,10.88,4.0
+TCK-3137,2025-05-31,Web,Urgent,Technical,3.44,
+TCK-3132,2025-06-30,Email,Medium,Technical,21.89,2.0
+TCK-3002,2025-01-05,Email,Medium,Tier 2 Support,10.81,1.0
+TCK-3115,2025-02-05,Email,Medium,Onboarding,8.71,3.0
+TCK-3134,2025-05-08,Web,Medium,Technical,20.84,3.0
+TCK-3160,2025-04-27,Email,Medium,Tier 1 Support,24.16,
+TCK-3168,2025-06-11,Phone,High,Technical,9.79,5.0
+TCK-3008,2025-03-15,Email,High,Tier 2 Support,11.46,2.0
+TCK-3143,2025-05-21,Email,Low,Technical,12.15,4.0
+TCK-3045,2025-06-08,Phone,Low,Onboarding,33.82,
+TCK-3028,2025-03-11,Phone,Medium,Tier 2 Support,5.34,2.0
+TCK-3139,2025-02-13,Chat,High,Tier 1 Support,1.87,2.0
+TCK-3108,2025-02-07,Web,Low,Tier 2 Support,64.12,3.0
+TCK-3090,2025-04-08,Chat,Low,Onboarding,43.35,2.0
+TCK-3171,2025-06-16,Web,Low,Technical,63.56,1.0
+TCK-3156,2025-04-09,Email,Medium,Tier 1 Support,21.5,2.0
+TCK-3024,2025-04-11,Email,Medium,Tier 1 Support,8.11,2.0
+TCK-3097,2025-03-19,Phone,High,Technical,7.48,5.0
+TCK-3080,2025-03-30,Email,Medium,Tier 2 Support,41.27,4.0
+TCK-3183,2025-06-18,Phone,High,Tier 1 Support,2.72,4.0
+TCK-3115,2025-02-05,Email,Medium,Onboarding,8.71,3.0
+TCK-3071,2025-05-26,Email,Low,Billing,23.97,5.0
+TCK-3068,2025-01-18,Chat,Medium,Tier 1 Support,18.98,3.0
+TCK-3146,2025-05-18,Chat,Urgent,Tier 1 Support,,3.0
+TCK-3153,2025-02-15,Email,High,Tier 1 Support,10.3,3.0
+TCK-3203,2025-04-31, Chat , high ,Tier 1 Support,fast,5.0
+TCK-3202,not-a-date,Phone,Medium,Billing,N/A,3.0
+TCK-3038,2025-03-17,Email,Medium,Billing,12.86,2.0
+TCK-3075,2025-06-24,Phone,High,Billing,5.32,4.0
+TCK-3130,2025-01-20,Email,Medium,Billing,30.93,1.0
+TCK-3141,2025-01-27,Email,High,Tier 1 Support,6.8,1.0
+TCK-3035,2025-04-13,Web,Urgent,Tier 2 Support,1.94,5.0
+TCK-3133,2025-02-27,Web,Medium,Technical,24.04,2.0
+TCK-3126,2025-03-11,Chat,Low,Billing,53.7,4.0
+TCK-3046,2025-06-27,Chat,Low,Billing,9.07,4.0
+TCK-3161,2025-02-25,Email,Medium,Technical,48.39,5.0
+TCK-3177,2025-06-12,Phone,Medium,Tier 2 Support,26.82,4.0
+TCK-3093,2025-05-21,Chat,Low,Tier 1 Support,31.4,1.0
+TCK-3110,2025-05-14,Phone,High,Tier 1 Support,2.85,
+TCK-3025,2025-04-05,Web,Low,Tier 2 Support,29.31,1.0
+TCK-3083,2025-06-18,Email,High,Onboarding,7.29,4.0
+TCK-3072,2025-02-07,Web,Medium,Tier 1 Support,35.29,2.0
+TCK-3162,2025-06-24,Chat,High,Billing,19.43,
+TCK-3077,2025-01-16,Phone,High,Tier 1 Support,8.22,5.0
+TCK-3014,2025-04-07,Chat,Medium,Tier 2 Support,6.93,4.0
+TCK-3184,2025-04-13,Chat,Low,Technical,19.66,2.0
+TCK-3082,2025-06-10,Email,Medium,Tier 2 Support,14.13,2.0
+TCK-3092,,Chat,Medium,Technical,14.69,2.0
+TCK-3081,2025-01-31,Web,Low,Tier 1 Support,11.07,3.0
+TCK-3116,2025-01-31,Chat,High,Onboarding,3.57,1.0
+TCK-3154,2025-03-04,Phone,High,Tier 2 Support,6.47,

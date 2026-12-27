@@ -1,0 +1,7 @@
+{
+  "dashboard": {
+    "cmd": ".opencode/scripts/dashboard_check.sh",
+    "show": ".opencode/artifacts/dashboard.png",
+    "timeout": 90
+  }
+}

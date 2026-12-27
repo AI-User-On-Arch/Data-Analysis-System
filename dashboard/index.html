@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Data Analysis System — Dashboard</title>
+    <script>
+      try {
+        const savedTheme = window.localStorage.getItem("company.theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation">
+      <div class="sidebar-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="13" width="4" height="7" rx="1" fill="currentColor" />
+            <rect x="10" y="9" width="4" height="11" rx="1" fill="currentColor" />
+            <rect x="17" y="5" width="4" height="15" rx="1" fill="currentColor" />
+          </svg>
+        </span>
+        <div class="brand-text">
+          <p class="brand-name">Data Analysis System</p>
+        </div>
+      </div>
+      <button class="settings-back-btn" id="settings-back-btn" type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5" />
+          <path d="M11 18l-6-6 6-6" />
+        </svg>
+        <span>Back to dashboards</span>
+      </button>
+      <nav class="sidebar-nav" id="sidebar-nav" aria-label="Decision dashboards">
+        <p class="sidebar-nav-placeholder">Loading dashboards…</p>
+      </nav>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <button
+      class="sidebar-toggle"
+      id="sidebar-toggle"
+      type="button"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="sidebar"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16" />
+        <path d="M4 12h16" />
+        <path d="M4 17h16" />
+      </svg>
+    </button>
+
+    <div class="main">
+      <header class="topbar" id="topbar">
+        <div class="topbar-left">
+          <span class="topbar-context">Workspace</span>
+          <span class="topbar-sep" aria-hidden="true">/</span>
+          <span class="topbar-dataset" id="topbar-dataset-name">No dataset</span>
+        </div>
+        <div class="account-area">
+          <button
+            class="account-button"
+            id="account-button"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="account-menu"
+          >
+            <span class="account-avatar" id="account-avatar">U1</span>
+            <span class="account-text">
+              <span class="account-id" id="account-button-id">user1</span>
+              <span class="account-role" id="account-button-role">Account</span>
+            </span>
+            <svg class="account-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div class="account-menu" id="account-menu" role="menu" hidden>
+            <div class="account-menu-head">
+              <span class="account-avatar account-avatar--sm" id="account-menu-avatar">U1</span>
+              <span class="account-menu-identity">
+                <span class="account-menu-id" id="account-menu-id">user1</span>
+                <span class="account-menu-role" id="account-menu-role">CEO</span>
+              </span>
+            </div>
+            <div class="account-menu-divider" role="separator"></div>
+            <button class="account-menu-item" id="open-settings-btn" type="button" role="menuitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.6 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
+              </svg>
+              <span>Settings</span>
+            </button>
+            <button class="account-menu-item" id="logout-btn" type="button" role="menuitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                <path d="M16 17l5-5-5-5" />
+                <path d="M21 12H9" />
+              </svg>
+              <span>Log out</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div id="error-banner" class="error-banner" role="alert" hidden></div>
+      <div id="loading" class="loading-state">Loading dataset…</div>
+
+      <div class="page" id="app" hidden>
+        <header class="page-header dashboard-hero">
+          <div class="header-main">
+            <h1 id="dashboard-title">Dashboard</h1>
+            <p class="dashboard-description" id="dashboard-description"></p>
+            <div class="headline-row">
+              <p class="dashboard-headline" id="dashboard-headline"></p>
+              <div class="status-chips" id="status-chips" aria-label="Status summary"></div>
+            </div>
+            <p class="subtitle" id="dataset-meta"></p>
+          </div>
+          <div class="header-badge" id="dataset-id-badge" title="Dataset ID"></div>
+        </header>
+
+        <section class="kpi-section" id="kpi-section" aria-label="Key performance indicators">
+          <div class="kpi-grid" id="kpi-grid"></div>
+        </section>
+
+        <section class="section" id="dashboard-content-section">
+          <div class="section-head">
+            <h2 id="dashboard-content-title">Charts</h2>
+            <span class="section-count" id="dashboard-content-count"></span>
+          </div>
+          <div class="chart-sections" id="dashboard-charts"></div>
+          <details class="quality-details" id="quality-view" hidden>
+            <summary>
+              <span class="quality-title">Show cleaning log and column profile</span>
+              <span class="quality-summary" id="quality-details-summary"></span>
+            </summary>
+            <div class="quality-body">
+              <p class="quality-note" id="quality-view-note"></p>
+              <div class="quality-controls" id="quality-controls">
+                <form class="quality-search" id="quality-search-form" role="search">
+                  <label class="quality-filter-label" for="quality-search-input">Search tables</label>
+                  <div class="quality-search-row">
+                    <input
+                      class="quality-search-input"
+                      id="quality-search-input"
+                      type="search"
+                      placeholder="Search rule, column, value…"
+                      aria-label="Search cleaning log and column profile"
+                      autocomplete="off"
+                    />
+                    <button class="quality-search-button" id="quality-search-button" type="submit">
+                      Search
+                    </button>
+                  </div>
+                </form>
+                <div class="quality-filters">
+                  <label class="quality-filter" for="quality-rule-filter">
+                    <span class="quality-filter-label">Cleaning rule</span>
+                    <select class="quality-select" id="quality-rule-filter">
+                      <option value="all">All rules</option>
+                    </select>
+                  </label>
+                  <label class="quality-filter" for="quality-profile-filter">
+                    <span class="quality-filter-label">Column profile</span>
+                    <select class="quality-select" id="quality-profile-filter">
+                      <option value="all">All columns</option>
+                      <option value="numeric">Numeric</option>
+                      <option value="categorical">Categorical</option>
+                      <option value="date">Date</option>
+                      <option value="missing">With missing values</option>
+                    </select>
+                  </label>
+                  <button class="quality-clear-button" id="quality-clear-button" type="button">
+                    Clear
+                  </button>
+                </div>
+              </div>
+              <div class="card quality-card">
+                <div class="quality-card-head">
+                  <h3>Cleaning log</h3>
+                  <span class="section-count" id="cleaning-log-count"></span>
+                </div>
+                <div class="table-wrap">
+                  <table id="cleaning-table"></table>
+                </div>
+              </div>
+              <div class="card quality-card">
+                <div class="quality-card-head">
+                  <h3>Column profile</h3>
+                  <span class="section-count" id="profile-count"></span>
+                </div>
+                <div class="table-wrap">
+                  <table id="profile-table"></table>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <section class="section" id="insights-section">
+          <div class="section-head">
+            <h2>Insights</h2>
+            <span class="section-count" id="insights-count"></span>
+          </div>
+          <div class="insights-groups" id="insights-groups"></div>
+        </section>
+      </div>
+
+      <div class="page settings-page" id="settings-view" hidden>
+        <header class="page-header">
+          <div class="header-main">
+            <p class="eyebrow">Data Analysis System</p>
+            <h1 id="settings-page-title">Settings</h1>
+            <p class="dashboard-description" id="settings-page-description">
+              Review your account, AI question settings, appearance, and workspace details.
+            </p>
+          </div>
+        </header>
+        <div id="settings-content"></div>
+      </div>
+    </div>
+
+    <div
+      class="ai-bar"
+      id="ai-bar"
+      role="region"
+      aria-label="Conversation and ask about this dataset"
+    >
+      <div class="ai-window">
+        <div class="ai-conversation-panel" id="ai-conversation-panel">
+          <div class="ai-panel-head">
+            <div class="ai-panel-heading">
+              <h2 id="ai-panel-title">AI conversation</h2>
+              <p class="ai-counter" id="ai-answer-counter"></p>
+            </div>
+            <button
+              class="ai-collapse-btn"
+              id="ai-bar-collapse"
+              type="button"
+              aria-expanded="true"
+              aria-label="Collapse conversation"
+              title="Collapse conversation"
+            >
+              <span>Collapse</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="ai-conversation"
+            id="ai-conversation"
+            role="log"
+            aria-live="polite"
+            aria-label="Conversation"
+            tabindex="0"
+          ></div>
+          <p class="ai-limit-note" id="ai-limit-note" hidden></p>
+        </div>
+        <form class="ai-input-panel" id="ai-form" autocomplete="off">
+          <div class="ai-bar-top">
+            <label class="ai-bar-label" for="ai-input">Ask AI</label>
+            <div class="ai-window-controls">
+              <button
+                class="ai-window-control"
+                id="ai-window-expand"
+                type="button"
+                aria-label="Show conversation"
+                title="Show conversation"
+                hidden
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 15l6-6 6 6" />
+                </svg>
+              </button>
+              <button
+                class="ai-window-control"
+                id="ai-window-hide"
+                type="button"
+                aria-label="Hide conversation and input window"
+                title="Hide conversation and input window"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M6 6l12 12" />
+                  <path d="M18 6L6 18" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="ai-bar-row">
+            <input
+              id="ai-input"
+              class="ai-input"
+              type="text"
+              placeholder="Ask a question about this dataset"
+              disabled
+            />
+            <button id="ai-send" class="ai-send" type="submit" disabled>Send</button>
+          </div>
+          <p class="ai-bar-last-answer" id="ai-bar-last-answer" hidden></p>
+          <div class="ai-bar-meta">
+            <span class="ai-bar-counter" id="ai-bar-counter">—</span>
+            <span class="ai-limit-note-inline" id="ai-bar-limit-note" hidden></span>
+            <span class="ai-bar-hint" id="ai-bar-hint">Default question is free.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <button
+      class="ai-fab"
+      id="ai-fab"
+      type="button"
+      aria-label="Open conversation window"
+      title="Open conversation window"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" />
+        <path d="M9.6 9.7a2.4 2.4 0 1 1 3.5 2.1c-.7.4-1.1.9-1.1 1.8" />
+        <circle cx="12" cy="15.6" r="0.9" fill="currentColor" stroke="none" />
+      </svg>
+    </button>
+
+    <div class="picker-overlay" id="account-picker" hidden>
+      <div
+        class="picker-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="picker-title"
+      >
+        <div class="picker-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="13" width="4" height="7" rx="1" fill="currentColor" />
+              <rect x="10" y="9" width="4" height="11" rx="1" fill="currentColor" />
+              <rect x="17" y="5" width="4" height="15" rx="1" fill="currentColor" />
+            </svg>
+          </span>
+          <div>
+            <p class="eyebrow">Data Analysis System</p>
+            <h2 id="picker-title">Choose an account</h2>
+          </div>
+        </div>
+        <p class="picker-sub">
+          Datasets and AI conversations are scoped to the selected account.
+        </p>
+        <div class="picker-list" id="account-list"></div>
+        <p class="picker-error" id="picker-error" hidden></p>
+        <button class="picker-retry" id="picker-retry" type="button" hidden>Try again</button>
+      </div>
+    </div>
+
+    <script src="./vendor/plotly.min.js"></script>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

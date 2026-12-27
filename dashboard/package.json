@@ -1,0 +1,14 @@
+{
+  "name": "company-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser dashboard for the Data Analysis System",
+  "scripts": {
+    "build": "tsc && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "plotly.js-dist-min": "^4.4.0",
+    "typescript": "^7.1.2"
+  }
+}
